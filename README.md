@@ -7,4 +7,6 @@
 | 入口 | 类型 | 讲什么 | 状态 | 站点地址 |
 |---|---|---|---|---|
 | [设计模式笔记](https://devzvn.github.io/design-patterns/) | 站点 | 23 个 GoF 模式 + 简单工厂，分导引、创建型、结构型、行为型、索引与辨析五组 | 34 篇目录，已上线 2 篇 | https://devzvn.github.io/design-patterns/ |
-| [大模型数学基础](https://devzvn.github.io/llm-math-foundations/) | 站点 | 看模型之前要补的数学：向量与矩阵、秩与逆、链式法则与梯度、分布 | 8 篇，已全部上线 | https://devzvn.github.io/llm-math-foundations/ |
+| [JVM](https://devzvn.github.io/jvm/) | 站点 | 以 JDK 25 LTS 为基线，从 Class 文件、类加载、运行时数据区读到垃圾回收与监控调优 | 44 篇目录，已上线 3 篇 | https://devzvn.github.io/jvm/ |
+| [MySQL](https://devzvn.github.io/mysql/) | 站点 | 以 MySQL 8.4 LTS 为基线，从 SQL、存储引擎、索引与事务读到复制、备份与调优 | 49 篇目录，正文尚未上线 | https://devzvn.github.io/mysql/ |
+| [大模型数学基础](https://devzvn.github.io/llm-math-foundations/) | 站点 | 看模型之前要补的数学：向量与矩阵、矩阵变换与运算、秩与逆、链式法则与梯度、分布 | 7 篇目录，已上线 3 篇 | https://devzvn.github.io/llm-math-foundations/ |
